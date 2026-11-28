@@ -7,48 +7,87 @@ author_profile: true
 
 ## Research Overview
 
-My research asks how Earth's climate, oceans, and water cycle changed during warm periods of deep time, and what those histories can tell us about future environmental change. Greenhouse worlds such as the Paleocene-Eocene Thermal Maximum, the Permian-Triassic transition, and the Triassic provide useful natural experiments, but they are difficult to read. The records are incomplete, their ages are uncertain, and the signals are often local rather than global.
+My group combines high-resolution astrochronology, geological records, and Earth-system models to reconstruct deep-time environmental change. We ask when changes occurred, how their magnitude varied across regions, and what drove them. Our work focuses on building geological time scales, reconstructing climate and ocean chemistry during abrupt carbon-cycle events, and tracing water exchange between continents and oceans in past greenhouse climates.
 
-I work on three linked problems. First, how can we build more reliable geological time scales? Second, how can scattered climate records be combined with Earth-system models to recover broader patterns? Third, how did water move between oceans, lakes, groundwater, and continents when large ice sheets were absent? To address these questions, my group develops computational tools, analyzes field and core records, and compares observations with model results. The aim is not simply to make older climate records more detailed, but to make them easier to test, compare, and use. I hope this work helps connect stratigraphy, paleoclimate, and quantitative methods, and offers a long-term perspective on climate change, sea level, ocean chemistry, and environmental thresholds.
+## Acycle and Triassic Time Scales
 
-## Acycle, Cyclostratigraphy, And Triassic Time Scales
+Uneven sedimentation can obscure orbital signals and complicate comparisons among geological records. We use evolutionary correlation to test candidate orbital cycles and estimate changes in sedimentation rate ([Li et al., 2018c](#ref-li-2018c)). I developed [Acycle](https://acycle.org/) to make these analyses reproducible. It combines spectral analysis, statistical tests, astronomical tuning, and sedimentary-noise modeling. Acycle 2.8 adds tools for working with unevenly spaced records and testing spectral peaks while controlling for multiple comparisons ([Li et al., 2019](#ref-li-2019); [Li, 2026](#ref-li-2026)).
 
-Geological records preserve time unevenly. A bed may represent years, centuries, or a much longer interval, and that uncertainty makes it hard to compare events from different places. Cyclostratigraphy uses repeated climate cycles recorded in sediments to estimate time, but the method needs transparent tests and reproducible tools.
+![Acycle interface showing its plotting and time-series analysis menus.](/images/research-figure-1-1.jpg)
 
-**Acycle as a practical tool for time-series analysis.** I developed Acycle to make common cyclostratigraphic and paleoclimate time-series methods easier to apply and check. The software brings together spectral analysis, Monte Carlo tests, astronomical tuning tools, visualization, and teaching functions in one platform. In recent versions, my group has added methods for testing the significance of cycles, handling larger datasets, and comparing alternative time-scale interpretations. I see Acycle mainly as infrastructure: it helps researchers and students examine whether a pattern in a sedimentary record is likely to be meaningful, and it makes the steps of an analysis easier to repeat.
+*Figure 1. The Acycle interface for geological time-series analysis.*
 
-![Figure 1. Overview of the Acycle software graphical user interface showing the main menus and available functions, including modules for file management, editing, plotting, generating basic series, mathematical operations, time series analysis, and help utilities.](/images/research-figure-1-1.jpg)
+We combine cyclostratigraphy with magnetostratigraphy, radiometric ages, fossils, and geochemistry to calibrate Triassic stages. These studies correlate Early Triassic sections in South China and Germany, refine the chronology of the Middle Triassic Anisian Stage in South China, and constrain the timing of environmental change and biological recovery after the end-Permian mass extinction ([Li et al., 2016](#ref-li-2016); [Li et al., 2018a](#ref-li-2018a); [Zhang et al., 2025](#ref-zhang-2025)).
 
-*Figure 1. Overview of the Acycle software graphical user interface showing the main menus and available functions, including modules for file management, editing, plotting, generating basic series, mathematical operations, time series analysis, and help utilities.*
+## Abrupt Carbon-Cycle Change
 
-**Triassic time scales and stratigraphic calibration.** A second part of this work applies these methods to the Triassic, a period that includes major environmental change and biological recovery after the end-Permian mass extinction. By combining cyclostratigraphy with magnetostratigraphy, radiometric ages, fossils, and geochemical records, we have worked to improve estimates of the durations and boundaries of key Triassic intervals. These time scales help researchers ask more precise questions about the pace of environmental change, the timing of ecological recovery, and links among climate, oceans, and life.
+We use astrochronology to estimate the rates of carbon release and environmental change recorded in sediments. Across the Permian-Triassic boundary, tuned carbon-isotope records and Earth-system simulations point to rapid, predominantly volcanic CO<sub>2</sub> emissions ([Cui et al., 2021](#ref-cui-2021)).
 
-## Timing And Spatial Patterns Of Major Carbon-Cycle Events
+For the Paleocene-Eocene Thermal Maximum (PETM), a tuned sediment record from the Atlantic Coastal Plain suggests the onset lasted about 6,000 years. The inferred duration constrains the rate of carbon release, and the timing suggests that orbital configuration may have helped trigger the event. The shelf calcium record also supports a rise in carbonate saturation above pre-event levels during recovery ([Li et al., 2022](#ref-li-2022)).
 
-Some short intervals in Earth history show rapid warming, ocean acidification, and large changes in the carbon cycle. Two examples are the Paleocene-Eocene Thermal Maximum and the Permian-Triassic Boundary event. They are not perfect analogues for the present, but they are valuable because they record how the Earth system responded to large carbon releases.
+![Proxy records and model results used to investigate the PETM and the Permian-Triassic carbon-isotope shift.](/images/research-figure-2.png)
 
-**Estimating rates and timing.** Using astrochronology and statistical tuning, I have worked to place these events on clearer time scales. For the Permian-Triassic Boundary event, this approach helps estimate how long the main carbon-isotope shift lasted and how quickly carbon may have entered the ocean-atmosphere system. For the Paleocene-Eocene Thermal Maximum, the timing points to a possible link between orbital configuration and the onset of the event. These results are useful because rates matter: the same total environmental change can have very different effects depending on how quickly it occurs.
+*Figure 2. Proxy records and model results for major carbon-cycle events.*
 
-![Figure 2. Timing carbon-cycle events. The panels compare model results and proxy records for the PETM and place the Permian-Triassic carbon-isotope shift in a broader perspective.](/images/research-figure-2.png)
+My group developed [DeepDA](https://github.com/mingsongli/deepDA) to combine scattered proxy observations with Earth-system simulations. Applied to the PETM, this approach reconstructs atmospheric CO<sub>2</sub> and ocean chemistry. The results show that ocean pH and carbonate saturation fell together, with the magnitude of acidification varying across regions ([Li et al., 2024](#ref-li-2024)).
 
-*Figure 2. Timing carbon-cycle events. The panels compare model results and proxy records for the PETM and place the Permian-Triassic carbon-isotope shift in a broader perspective.*
+![Maps of reconstructed surface-ocean pH, seafloor carbonate content, and carbonate saturation before and during the PETM.](/images/research-figure-3.png)
 
-**Reconstructing broader climate and ocean patterns.** Many ancient climate records come from a limited number of places. To move beyond site-by-site comparison, I developed DeepDA, a data-assimilation framework that combines proxy records with Earth-system model output. Applied to the Paleocene-Eocene Thermal Maximum, this work helps estimate changes in atmospheric CO2, ocean pH, and carbonate saturation, while also showing that ocean acidification was spatially uneven. The value of this approach is that it makes the assumptions behind reconstructions more explicit and allows scattered evidence to be tested in a common framework.
+*Figure 3. Reconstructed ocean chemistry and seafloor carbonate before and during the PETM.*
 
-![Figure 3. PETM data assimilation. Reconstructed changes in surface-ocean pH, seafloor carbonate content, and carbonate saturation before and during the event.](/images/research-figure-3.png)
+## Sea Level, Lake Level, and Groundwater
 
-*Figure 3. PETM data assimilation. Reconstructed changes in surface-ocean pH, seafloor carbonate content, and carbonate saturation before and during the event.*
+Sea and lake levels fluctuated even when continental ice sheets were limited. We use sedimentary noise to infer relative water depth and assess how orbital forcing influenced water levels in marine and lake basins ([Li et al., 2018b](#ref-li-2018b); [Wang et al., 2020](#ref-wang-2020); [Wang et al., 2022](#ref-wang-2022)). Late Triassic sedimentary records and climate simulations help explain why hydrological responses differed by region ([Wang et al., 2023](#ref-wang-2023)).
 
-## Sea Level, Lake Level, And The Role Of Continental Water
+![Climate simulations showing how orbital forcing changes precipitation minus evaporation in selected basins and regions at 210 Ma.](/images/research-figure-4.png)
 
-Warm periods without large continental ice sheets still show repeated sea-level and lake-level changes. This raises a basic question: if ice volume was not the main driver, where did the water move? My work explores whether changes in continental water storage, especially groundwater, may have contributed to these long-term fluctuations.
+*Figure 4. Modeled hydrological response to orbital forcing at 210 Ma.*
 
-**Reconstructing water-depth change.** I proposed a sedimentary-noise approach to estimate relative changes in water depth from stratigraphic records. The idea is simple: the amount of background variability preserved in sediments can carry information about water depth and depositional setting. Implemented in Acycle and combined with geological observations, this method has been used to compare sea-level and lake-level changes across several greenhouse intervals. These comparisons suggest that long-period orbital forcing can pace regional hydrologic change, but that the response differs by latitude and basin setting.
+The **Sponge Continent hypothesis** proposes that orbital forcing can shift water between continental aquifers and oceans, contributing to sea-level change. We test this mechanism by comparing dated lake- and sea-level records with simulated water balances ([Li et al., 2023](#ref-li-2023)). We also examine how sea level relates to marine biodiversity. During the Cambrian SPICE event, sea-level fluctuations preceded changes in benthic species richness by about 70,000 years ([Wang et al., 2026](#ref-wang-2026)).
 
-![Figure 4. Hydrologic modeling at 210 Ma. The panels show how orbital forcing affects precipitation minus evaporation across selected basins and broader regions.](/images/research-figure-4.png)
+## References
 
-*Figure 4. Hydrologic modeling at 210 Ma. The panels show how orbital forcing affects precipitation minus evaporation across selected basins and broader regions.*
+Cui, Y., Li, M., van Soelen, E.E., et al., 2021. Massive and rapid predominantly volcanic CO<sub>2</sub> emission during the end-Permian mass extinction. *Proc. Natl. Acad. Sci. U.S.A.* 118, e2014701118. [doi:10.1073/pnas.2014701118](https://doi.org/10.1073/pnas.2014701118).
+{: #ref-cui-2021}
 
-**The Sponge Continent hypothesis.** Building on these reconstructions, I proposed the Sponge Continent hypothesis as a testable way to think about groundwater in greenhouse climates. In this view, continental aquifers can store and release water over long timescales, partly buffering or amplifying sea-level change. The hypothesis does not replace other mechanisms; rather, it adds a component that may have been underestimated. Testing it requires better records, improved models, and careful comparison among basins. Its broader value is to bring groundwater into discussions of ancient sea level, climate, and ecosystem change.
+Li, M., Ogg, J., Zhang, Y., et al., 2016. Astronomical tuning of the end-Permian extinction and the Early Triassic Epoch of South China and Germany. *Earth Planet. Sci. Lett.* 441, 10-25. [doi:10.1016/j.epsl.2016.02.017](https://doi.org/10.1016/j.epsl.2016.02.017).
+{: #ref-li-2016}
 
-Overall, my research aims to make deep-time climate records more useful: better dated, more quantitative, and more closely connected to mechanisms. I hope these efforts help provide a geological perspective on climate change while also giving students and collaborators practical tools for open, reproducible research.
+Li, M., Huang, C., Hinnov, L., et al., 2018a. Astrochronology of the Anisian stage (Middle Triassic) at the Guandao reference section, South China. *Earth Planet. Sci. Lett.* 482, 591-606. [doi:10.1016/j.epsl.2017.11.042](https://doi.org/10.1016/j.epsl.2017.11.042).
+{: #ref-li-2018a}
+
+Li, M., Hinnov, L.A., Huang, C., et al., 2018b. Sedimentary noise and sea levels linked to land-ocean water exchange and obliquity forcing. *Nat. Commun.* 9, 1004. [doi:10.1038/s41467-018-03454-y](https://doi.org/10.1038/s41467-018-03454-y).
+{: #ref-li-2018b}
+
+Li, M., Kump, L.R., Hinnov, L.A., et al., 2018c. Tracking variable sedimentation rates and astronomical forcing in Phanerozoic paleoclimate proxy series with evolutionary correlation coefficients and hypothesis testing. *Earth Planet. Sci. Lett.* 501, 165-179. [doi:10.1016/j.epsl.2018.08.041](https://doi.org/10.1016/j.epsl.2018.08.041).
+{: #ref-li-2018c}
+
+Li, M., Hinnov, L., Kump, L., 2019. Acycle: Time-series analysis software for paleoclimate research and education. *Comput. Geosci.* 127, 12-22. [doi:10.1016/j.cageo.2019.02.011](https://doi.org/10.1016/j.cageo.2019.02.011).
+{: #ref-li-2019}
+
+Li, M., Bralower, T.J., Kump, L.R., et al., 2022. Astrochronology of the Paleocene-Eocene Thermal Maximum on the Atlantic Coastal Plain. *Nat. Commun.* 13, 5618. [doi:10.1038/s41467-022-33390-x](https://doi.org/10.1038/s41467-022-33390-x).
+{: #ref-li-2022}
+
+Li, M., Zhang, H., Wang, M., et al., 2023. Astronomically forced changes in groundwater reservoirs and sea level during the greenhouse world. *Chin. Sci. Bull.* 68, 1517-1527. [doi:10.1360/TB-2022-0790](https://doi.org/10.1360/TB-2022-0790).
+{: #ref-li-2023}
+
+Li, M., Kump, L.R., Ridgwell, A., et al., 2024. Coupled decline in ocean pH and carbonate saturation during the Palaeocene-Eocene Thermal Maximum. *Nat. Geosci.* 17, 1299-1305. [doi:10.1038/s41561-024-01579-y](https://doi.org/10.1038/s41561-024-01579-y).
+{: #ref-li-2024}
+
+Li, M., 2026. Acycle: Enhanced time-series analysis software for geoscience research and education. *Sci. China Earth Sci.* 69, 1066-1071. [doi:10.1007/s11430-025-1848-7](https://doi.org/10.1007/s11430-025-1848-7).
+{: #ref-li-2026}
+
+Wang, M., Chen, H., Huang, C., et al., 2020. Astronomical forcing and sedimentary noise modeling of lake-level changes in the Paleogene Dongpu Depression of North China. *Earth Planet. Sci. Lett.* 535, 116116. [doi:10.1016/j.epsl.2020.116116](https://doi.org/10.1016/j.epsl.2020.116116).
+{: #ref-wang-2020}
+
+Wang, M., Li, M., Kemp, D.B., et al., 2022. Sedimentary noise modeling of lake-level change in the Late Triassic Newark Basin of North America. *Glob. Planet. Change* 208, 103706. [doi:10.1016/j.gloplacha.2021.103706](https://doi.org/10.1016/j.gloplacha.2021.103706).
+{: #ref-wang-2022}
+
+Wang, M., Li, M., Kemp, D.B., et al., 2023. Late Triassic sedimentary records reveal the hydrological response to climate forcing and the history of the chaotic Solar System. *Earth Planet. Sci. Lett.* 607, 118052. [doi:10.1016/j.epsl.2023.118052](https://doi.org/10.1016/j.epsl.2023.118052).
+{: #ref-wang-2023}
+
+Wang, M., Shi, Y., Yang, A., et al., 2026. Coupled sea-level and biodiversity dynamics during the Cambrian SPICE event. *Nat. Commun.* [doi:10.1038/s41467-026-78601-x](https://doi.org/10.1038/s41467-026-78601-x).
+{: #ref-wang-2026}
+
+Zhang, H., Chen, Y., Ogg, J.G., et al., 2025. Astronomically calibrated integrated stratigraphy of the Induan Stage (Early Triassic) and significance for the Permian-Triassic mass extinction and aftermath. *Earth Planet. Sci. Lett.* 669, 119563. [doi:10.1016/j.epsl.2025.119563](https://doi.org/10.1016/j.epsl.2025.119563).
+{: #ref-zhang-2025}
