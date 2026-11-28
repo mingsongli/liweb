@@ -31,6 +31,8 @@ Paleoclimatology; paleohydrology; astronomical forcing; sedimentology; Earth-sys
 
 Selected awards and honors
 ======
+* 2026 Outstanding Young Scholar Award, AEGON-INDUSTRIAL Fund Fellowship, Peking University
+* 2026 Stanford/Elsevier World's Top 2% Scientists
 * 2026 Sun Shu Prize, International Association of Sedimentologists (IAS)
 * 2025 The 4th "China Sun Shu Award"
 * 2025 China's Top 10 Advances in Paleontology (2024)
