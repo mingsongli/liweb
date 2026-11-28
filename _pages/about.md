@@ -7,9 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-I am an Assistant Professor in the School of Earth and Space Sciences at Peking University. My research focuses on paleoclimate, stratigraphy, astronomical forcing, paleohydrology, Earth-system modeling, data assimilation, and time-series analysis.
+I am an Assistant Professor in the School of Earth and Space Sciences at Peking University. My research uses high-resolution astrochronology and geoscience AI to understand how surface systems on Earth and Mars have evolved.
 
-My group studies how Earth's climate, oceans, and water cycle changed during warm intervals of deep time. We work with geological records, computational tools, and model-data comparison to ask how quickly environmental change happened, how it differed from place to place, and what mechanisms connected climate, sea level, groundwater, and ocean chemistry.
+My group studies Earth's deep-time climate, oceans, water cycle, and solid interior, as well as environmental change on Mars. We use geological records, computation, and model-data comparisons to trace rates and patterns of change and explore links among astronomical forcing, Earth's interior, oceans, groundwater, ecosystems, and climate.
 
 I also develop open research tools, including [Acycle](https://acycle.org/) for cyclostratigraphy and paleoclimate time-series analysis, and [DeepDA](https://github.com/mingsongli/deepDA) for paleoclimate data assimilation.
 
