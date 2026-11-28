@@ -16,6 +16,17 @@ I also develop open research tools, including [Acycle](https://acycle.org/) for 
 ## News
 
 <article class="research-news-card research-news-card--thumbnail">
+  <a href="{{ '/people/rui-geng/' | relative_url }}" target="_blank" rel="noopener noreferrer">
+    <img src="{{ '/images/people/rui-geng.jpg' | relative_url }}" alt="Rui Geng" width="591" height="850" />
+  </a>
+  <div>
+    <h3><a href="{{ '/people/rui-geng/' | relative_url }}" target="_blank" rel="noopener noreferrer">Welcome Rui Geng to the group</a></h3>
+    <p class="news-date">Published: <time datetime="2026-11-28">November 28, 2026</time></p>
+    <p>We welcome Rui Geng, an undergraduate geology student at Peking University, to the Deep-Time Global Change Group. His research focuses on cyclostratigraphy and astrochronology of the Early Triassic.</p>
+  </div>
+</article>
+
+<article class="research-news-card research-news-card--thumbnail">
   <a href="/news/acycle-highly-cited-paper/" target="_blank" rel="noopener noreferrer">
     <img src="/images/acycle-highly-cited-paper.png" alt="Web of Science record marking the Acycle paper as a Highly Cited Paper" width="2214" height="1486" />
   </a>

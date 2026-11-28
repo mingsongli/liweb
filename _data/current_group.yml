@@ -46,3 +46,8 @@
       role: "Undergraduate Student"
       image: "/images/people/zhenglei-wu.png"
       url: "/people/zhenglei-wu/"
+    - name: "Rui Geng"
+      role: "Undergraduate Student"
+      image: "/images/people/rui-geng.jpg"
+      url: "/people/rui-geng/"
+      new_tab: true
