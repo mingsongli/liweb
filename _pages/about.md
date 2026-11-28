@@ -15,6 +15,25 @@ I also develop open research tools, including [Acycle](https://acycle.org/) for 
 
 ## News
 
+<article class="research-news-card research-news-card--thumbnail">
+  <a href="/news/acycle-highly-cited-paper/" target="_blank" rel="noopener noreferrer">
+    <img src="/images/acycle-highly-cited-paper.png" alt="Web of Science record marking the Acycle paper as a Highly Cited Paper" width="2214" height="1486" />
+  </a>
+  <div>
+    <h3><a href="/news/acycle-highly-cited-paper/" target="_blank" rel="noopener noreferrer">Acycle paper recognized as a Highly Cited Paper</a></h3>
+    <p class="news-date">Published: <time datetime="2026-11-28">November 28, 2026</time></p>
+    <p>Web of Science has designated Mingsong Li's 2026 paper on Acycle 2.8, published in <em>Science China Earth Sciences</em>, a Highly Cited Paper.</p>
+  </div>
+</article>
+
+<article class="research-news-card research-news-card--thumbnail">
+  <img src="/images/20261120-teaching-award.jpg" alt="Mingsong Li's teaching award certificate from Peking University" width="333" height="480" />
+  <div>
+    <h3>Mingsong Li receives the 2026 Outstanding Young Scholar Award from Peking University's AEGON-INDUSTRIAL Fund Fellowship</h3>
+    <p class="news-date"><time datetime="2026-11-20">November 20, 2026</time></p>
+  </div>
+</article>
+
 <article class="research-news-card research-news-card--text">
   <div>
     <h3><a href="https://doi.org/10.1073/pnas.2538105123" target="_blank" rel="noopener noreferrer">PNAS study clarifies marine–terrestrial synchrony of the end-Permian extinction peak</a></h3>

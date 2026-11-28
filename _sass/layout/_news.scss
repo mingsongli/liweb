@@ -42,6 +42,11 @@
   margin: 0 0 1.25rem;
 }
 
+.research-news-card--thumbnail img,
+.news-hero-image.news-screenshot {
+  aspect-ratio: auto;
+}
+
 .news-figure {
   margin: 0 0 1.25rem;
 }
@@ -60,4 +65,8 @@
   .research-news-card {
     grid-template-columns: 1fr;
   }
+}
+
+.research-news-card--thumbnail {
+  grid-template-columns: clamp(72px, 24%, 124px) minmax(0, 1fr);
 }
